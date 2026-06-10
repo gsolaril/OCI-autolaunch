@@ -1,0 +1,22 @@
+{
+  "instance": {
+    "compartment_ocid": "TODO_ocid1....",
+    "subnet_name": "...",
+    "subnet_ocid": "",
+    "availability_domain": "TODO_claL:ME-...",
+    "display_name": "...",
+    "shape": "VM...",
+    "sets": [
+      {"ocpus": 2, "memory_gbs": 12},
+      {"ocpus": 3, "memory_gbs": 18},
+      {"ocpus": 4, "memory_gbs": 24}
+    ],
+    "assign_public_ip": true,
+    "ssh_public_key_path": "..."
+  },
+  "retry": {
+    "interval_seconds": 60,
+    "interval_range_width": 20,
+    "max_attempts": 0
+  }
+}

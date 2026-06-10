@@ -1,0 +1,14 @@
+[oci]
+# Standard OCI config fields — replace every TODO before running.
+tenancy_ocid = TODO_...
+user_ocid = TODO_...
+region = me-dubai-1
+fingerprint = TODO_xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx
+private_key_path = ./.oci.example/file.pem
+# Optional if key is encrypted
+private_key_passphrase =
+
+# Optional profile name in ~/.oci/config if you want to re-use it
+use_oci_config_file = false
+oci_config_profile = DEFAULT
+oci_config_path = ~/.oci.example/config

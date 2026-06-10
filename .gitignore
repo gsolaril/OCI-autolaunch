@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OCI credentials and runtime logs for this project
+auth.ini
+config.json
+.oci/
+config.ini
+logs/
+instructions.md
